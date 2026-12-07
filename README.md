@@ -3,10 +3,10 @@
 ## 工作流
 
 <p align="center">
-  <img src="https://github.com/LicenseProliferation/MimoApplyDemo/blob/main/workflow%20of%20rule%20construction.png" width="600"/>
+  <img src="[https://github.com/LicenseProliferation/MimoApplyDemo/blob/main/workflow%20of%20rule%20construction.png](https://github.com/LicenseProliferation/KimiApplyDemo/blob/main/workflow.png)" width="600"/>
 </p>
 
-## 当前结果
+## 部分预定义知识
 
 <p align="center">
   <img src="https://github.com/LicenseProliferation/MimoApplyDemo/blob/main/License%20Term%20Taxonomy.png" width="600"/>
